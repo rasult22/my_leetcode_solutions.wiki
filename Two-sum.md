@@ -21,11 +21,36 @@ Input: nums = [3,3], target = 6
 Output: [0,1]
  
 ```
-Constraints:
+Constraints:  
+  
+2 <= nums.length <= 104  
+-109 <= nums[i] <= 109  
+-109 <= target <= 109  
+Only one valid answer exists.  
 
-2 <= nums.length <= 104
--109 <= nums[i] <= 109
--109 <= target <= 109
-Only one valid answer exists.
+My solution: 
+```JavaScript
+/**
+ * @param {number[]} nums
+ * @param {number} target
+ * @return {number[]}
+ */
+var twoSum = function(nums, target) {
+     for(let i = 0; i < nums.length; i++) {
+         let secondOutput = i + 1 
+         while (secondOutput < nums.length) {
+             if(nums[i] + nums[secondOutput] === target) {
+                 return [i, secondOutput]
+             } else {
+                 secondOutput++
+             }
+         }
+     }
+};
+
+
+twoSum([1,3,4], 6)
+
+```
  
 
