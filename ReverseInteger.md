@@ -22,9 +22,9 @@ Output: 21
 `Output: 0`
  
 
-Constraints:
+**Constraints:**
   
--231 <= x <= 231 - 1
+`-231 <= x <= 231 - 1`
 
 
 
