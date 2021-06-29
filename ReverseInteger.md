@@ -47,5 +47,5 @@ var reverse = function(input) {
     return output
 };
 ```
-
+**Results:**
 ![Speed Result](https://i.ibb.co/nLZycbD/image.png)
